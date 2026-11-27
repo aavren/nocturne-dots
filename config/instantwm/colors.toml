@@ -1,0 +1,186 @@
+# nocturne — color palette for instantWM
+# Included from config.toml. Keep this file separate so the palette can be
+# reused by other rice components (waybar, kitty, rofi, ...).
+
+[colors.tag.normal.inactive]
+foreground = "#98A3B3"
+background = "#2B303B"
+detail = "#2B303B"
+
+[colors.tag.normal.filled]
+foreground = "#E6EAF0"
+background = "#414957"
+detail = "#829AB5"
+
+[colors.tag.normal.focus]
+foreground = "#2B303B"
+background = "#9BB4C7"
+detail = "#5E7391"
+
+[colors.tag.normal.nofocus]
+foreground = "#E6EAF0"
+background = "#5E7391"
+detail = "#829AB5"
+
+[colors.tag.normal.empty]
+foreground = "#AAB4C1"
+background = "#353B47"
+detail = "#4D5665"
+
+[colors.tag.normal.urgent]
+foreground = "#2B303B"
+background = "#B8838A"
+detail = "#C29A80"
+
+[colors.tag.hover.inactive]
+foreground = "#C8CFD8"
+background = "#353B47"
+detail = "#4D5665"
+
+[colors.tag.hover.filled]
+foreground = "#E6EAF0"
+background = "#4D5665"
+detail = "#9BB4C7"
+
+[colors.tag.hover.focus]
+foreground = "#2B303B"
+background = "#B6CBD9"
+detail = "#9BB4C7"
+
+[colors.tag.hover.nofocus]
+foreground = "#E6EAF0"
+background = "#7388A5"
+detail = "#9BB4C7"
+
+[colors.tag.hover.empty]
+foreground = "#E6EAF0"
+background = "#4D5665"
+detail = "#5E7391"
+
+[colors.tag.hover.urgent]
+foreground = "#2B303B"
+background = "#C9999F"
+detail = "#C29A80"
+
+[colors.window.normal.focus]
+foreground = "#E6EAF0"
+background = "#414957"
+detail = "#829AB5"
+
+[colors.window.normal.normal]
+foreground = "#C8CFD8"
+background = "#2B303B"
+detail = "#353B47"
+
+[colors.window.normal.minimized]
+foreground = "#4D5665"
+background = "#2B303B"
+detail = "#2B303B"
+
+[colors.window.normal.sticky]
+foreground = "#2B303B"
+background = "#CDBB93"
+detail = "#C29A80"
+
+[colors.window.normal.sticky_focus]
+foreground = "#2B303B"
+background = "#A5B99C"
+detail = "#8FAFA8"
+
+[colors.window.normal.edge_scratchpad]
+foreground = "#2B303B"
+background = "#C29A80"
+detail = "#B8838A"
+
+[colors.window.normal.edge_scratchpad_focus]
+foreground = "#2B303B"
+background = "#8FAFA8"
+detail = "#9BB4C7"
+
+[colors.window.normal.urgent]
+foreground = "#2B303B"
+background = "#B8838A"
+detail = "#C29A80"
+
+[colors.window.hover.focus]
+foreground = "#E6EAF0"
+background = "#4D5665"
+detail = "#9BB4C7"
+
+[colors.window.hover.normal]
+foreground = "#E6EAF0"
+background = "#353B47"
+detail = "#4D5665"
+
+[colors.window.hover.minimized]
+foreground = "#5D6675"
+background = "#2B303B"
+detail = "#2B303B"
+
+[colors.window.hover.sticky]
+foreground = "#2B303B"
+background = "#DCCDA9"
+detail = "#CDBB93"
+
+[colors.window.hover.sticky_focus]
+foreground = "#2B303B"
+background = "#BCCDB4"
+detail = "#A5B99C"
+
+[colors.window.hover.edge_scratchpad]
+foreground = "#2B303B"
+background = "#D2AE95"
+detail = "#C29A80"
+
+[colors.window.hover.edge_scratchpad_focus]
+foreground = "#2B303B"
+background = "#A5C1BA"
+detail = "#8FAFA8"
+
+[colors.window.hover.urgent]
+foreground = "#2B303B"
+background = "#C9999F"
+detail = "#B8838A"
+
+[colors.close_button.normal.normal]
+foreground = "#2B303B"
+background = "#B8838A"
+detail = "#C29A80"
+
+[colors.close_button.normal.locked]
+foreground = "#2B303B"
+background = "#CDBB93"
+detail = "#C29A80"
+
+[colors.close_button.normal.fullscreen]
+foreground = "#2B303B"
+background = "#A5B99C"
+detail = "#8FAFA8"
+
+[colors.close_button.hover.normal]
+foreground = "#2B303B"
+background = "#C9999F"
+detail = "#B8838A"
+
+[colors.close_button.hover.locked]
+foreground = "#2B303B"
+background = "#DCCDA9"
+detail = "#CDBB93"
+
+[colors.close_button.hover.fullscreen]
+foreground = "#2B303B"
+background = "#BCCDB4"
+detail = "#A5B99C"
+
+[colors.border]
+normal = "#4D5665"
+tile_focus = "#9BB4C7"
+float_focus = "#A5B99C"
+snap = "#CDBB93"
+
+[colors.status]
+foreground = "#E6EAF0"
+background = "#2B303B"
+detail = "#353B47"
+separator = "#4D5665"
+hover = "#9BB4C7"

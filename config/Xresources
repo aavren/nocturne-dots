@@ -1,0 +1,45 @@
+! Nord Xresources — nocturne rice for instantWM
+
+*.background: #2B303B
+*.foreground: #C8CFD8
+
+! black
+*color0: #353B47
+*color8: #4D5665
+
+! red
+*color1: #B8838A
+*color9: #C29A80
+
+! green
+*color2: #A5B99C
+*color10: #A5B99C
+
+! yellow
+*color3: #CDBB93
+*color11: #CDBB93
+
+! blue
+*color4: #829AB5
+*color12: #9BB4C7
+
+! magenta
+*color5: #A693AE
+*color13: #A693AE
+
+! cyan
+*color6: #8FAFA8
+*color14: #8FAFA8
+
+! white
+*color7: #DCE1E8
+*color15: #E6EAF0
+
+URxvt.scrollBar: false
+URxvt.perl-ext-common: resize-font
+URxvt.font: xft:FiraCode Nerd Font Mono:size=13
+
+xterm*faceName: Fira Code Nerd Font Mono
+xterm*faceSize: 12
+
+Xcursor.size: 24

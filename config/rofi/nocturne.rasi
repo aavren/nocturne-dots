@@ -1,0 +1,117 @@
+// Nord theme for rofi — nocturne rice for instantWM
+
+* {
+    background:     rgba(43, 48, 59, 96%);
+    background-alt: rgba(53, 59, 71, 96%);
+    foreground:     rgba(230, 234, 240, 100%);
+    selected:       rgba(155, 180, 199, 100%);
+    active:         rgba(130, 154, 181, 100%);
+    urgent:         rgba(184, 131, 138, 100%);
+    border:         rgba(77, 86, 101, 100%);
+    divider:        rgba(77, 86, 101, 100%);
+}
+
+* {
+    selected-normal-foreground: rgba(43, 48, 59, 100%);
+    selected-normal-background: @selected;
+    normal-foreground:          @foreground;
+    normal-background:          @background;
+    alternate-normal-foreground:@foreground;
+    alternate-normal-background:@background;
+    selected-active-foreground: rgba(43, 48, 59, 100%);
+    selected-active-background: @active;
+    urgent-foreground:          rgba(230, 234, 240, 100%);
+    urgent-background:          @background;
+    selected-urgent-foreground: rgba(43, 48, 59, 100%);
+    selected-urgent-background: @urgent;
+    border-color:               @border;
+    separatorcolor:             @divider;
+    spacing:                    2;
+    background-color:           @background;
+}
+
+#window {
+    border: 1;
+    padding: 10;
+    border-radius: 8;
+}
+
+#mainbox {
+    background-color: inherit;
+    border: 0;
+    padding: 0;
+}
+
+#inputbar {
+    spacing: 4;
+    padding: 8 10;
+    border-radius: 8;
+    background-color: @background-alt;
+    text-color: @foreground;
+}
+
+#entry {
+    padding: 4 6;
+    text-color: @foreground;
+}
+
+#prompt {
+    padding: 4 6;
+    text-color: @active;
+}
+
+#textbox {
+    text-color: @foreground;
+}
+
+#case-indicator {
+    text-color: @selected;
+}
+
+#element {
+    border: 0;
+    padding: 6 10;
+    border-radius: 8;
+}
+
+#element.normal.normal {
+    background-color: @normal-background;
+    text-color: @normal-foreground;
+}
+
+#element.normal.urgent {
+    background-color: @urgent-background;
+    text-color: @urgent-foreground;
+}
+
+#element.normal.active {
+    background-color: @normal-background;
+    text-color: @active;
+}
+
+#element.selected.normal {
+    background-color: @selected-normal-background;
+    text-color: @selected-normal-foreground;
+}
+
+#element.selected.urgent {
+    background-color: @selected-urgent-background;
+    text-color: @selected-urgent-foreground;
+}
+
+#element.selected.active {
+    background-color: @selected-active-background;
+    text-color: @selected-active-foreground;
+}
+
+#element.alternate.normal {
+    background-color: @alternate-normal-background;
+    text-color: @alternate-normal-foreground;
+}
+
+#scrollbar { border: 0; }
+
+#button.selected {
+    background-color: @selected;
+    text-color: @background;
+}

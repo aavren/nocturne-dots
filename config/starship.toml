@@ -1,0 +1,107 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = false
+
+[line_break]
+disabled = true
+
+[character]
+success_symbol = "[](bold green)"
+error_symbol = "[](bold red)"
+vimcmd_symbol = "[](bold cyan)"
+
+[format]
+style = "bold"
+add_newline = false
+
+[aws]
+symbol = "  "
+style = "yellow"
+
+[conda]
+symbol = " "
+style = "green"
+
+[dart]
+symbol = " "
+style = "cyan"
+
+[directory]
+read_only = " 󰌾 "
+style = "bold blue"
+
+[docker_context]
+symbol = " "
+style = "cyan"
+
+[elixir]
+symbol = " "
+style = "purple"
+
+[elm]
+symbol = " "
+style = "blue"
+
+[git_branch]
+symbol = " "
+style = "bold purple"
+
+[golang]
+symbol = " "
+style = "cyan"
+
+[hg_branch]
+symbol = " "
+style = "purple"
+
+[java]
+symbol = " "
+style = "red"
+
+[julia]
+symbol = " "
+style = "purple"
+
+[memory_usage]
+symbol = "󰍛 "
+style = "yellow"
+
+[nim]
+symbol = " "
+style = "yellow"
+
+[nix_shell]
+symbol = " "
+style = "cyan"
+
+[package]
+symbol = "󰏗 "
+style = "yellow"
+
+[perl]
+symbol = " "
+style = "blue"
+
+[php]
+symbol = " "
+style = "purple"
+
+[python]
+symbol = " "
+style = "yellow"
+
+[ruby]
+symbol = " "
+style = "red"
+
+[rust]
+symbol = " "
+style = "red"
+
+[scala]
+symbol = " "
+style = "red"
+
+[swift]
+symbol = "󰛤 "
+style = "yellow"

@@ -1,0 +1,153 @@
+@import "colors.css";
+
+* {
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+  font-family: "Inter", "FiraCode Nerd Font Propo", "Symbols Nerd Font", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+window#waybar {
+  background: transparent;
+  color: @text;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  background: alpha(@base, 0.92);
+  border: 1px solid @surface1;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px alpha(@crust, 0.35);
+}
+
+.modules-right { padding-left: 4px; }
+
+tooltip {
+  background: @mantle;
+  color: @text;
+  border: 1px solid @surface2;
+  border-radius: 10px;
+}
+
+tooltip label { padding: 10px 12px; }
+
+button {
+  box-shadow: none;
+  text-shadow: none;
+  background: transparent;
+  color: @overlay2;
+}
+
+button:hover {
+  box-shadow: none;
+  text-shadow: none;
+  background: @surface1;
+  color: @text;
+}
+
+#custom-instantos {
+  min-width: 22px;
+  margin-left: 9px;
+  margin-right: 1px;
+  background-image: url("instantos.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 22px 22px;
+}
+
+#workspaces { padding: 4px; }
+
+#workspaces button {
+  min-width: 22px;
+  margin: 0 1px;
+  padding: 0 2px;
+  border-radius: 8px;
+}
+
+#workspaces button.empty { color: @overlay0; }
+
+#workspaces button:not(.empty):not(.active) {
+  color: @lavender;
+  background: @surface0;
+}
+
+#workspaces button.visible {
+  color: @sky;
+  background: @surface0;
+}
+
+#workspaces button.active {
+  min-width: 22px;
+  color: @crust;
+  background: @sky;
+}
+
+#workspaces button.urgent {
+  color: @crust;
+  background: @red;
+}
+
+#window {
+  min-width: 80px;
+  padding: 0 14px;
+  color: @subtext1;
+}
+
+window#waybar.empty .modules-center {
+  background: transparent;
+  border-color: transparent;
+}
+
+#pulseaudio,
+#idle_inhibitor,
+#cpu,
+#custom-temperature,
+#backlight,
+#battery,
+#clock {
+  padding: 0 10px;
+  border-radius: 9px;
+}
+
+#pulseaudio { color: @sky; }
+#pulseaudio.muted { color: @overlay0; }
+
+#idle_inhibitor { color: @overlay0; font-size: 14px; }
+
+#idle_inhibitor.activated {
+  color: @peach;
+  background: @surface0;
+}
+
+#cpu,
+#custom-temperature { color: @green; }
+
+#cpu.warning,
+#custom-temperature.warning { color: @yellow; }
+
+#cpu.critical,
+#custom-temperature.critical {
+  color: @red;
+  background: alpha(@red, 0.12);
+}
+
+#backlight { color: @yellow; }
+#battery { color: @teal; }
+#battery.warning { color: @yellow; }
+
+#battery.critical:not(.charging) {
+  color: @red;
+  background: alpha(@red, 0.12);
+}
+
+#battery.charging,
+#battery.plugged,
+#battery.full { color: @green; }
+
+#clock {
+  margin-right: 4px;
+  color: @mauve;
+}

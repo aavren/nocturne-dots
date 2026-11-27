@@ -1,0 +1,47 @@
+# Nord theme for Alacritty — nocturne rice for instantWM
+# Import from alacritty.toml with:
+#   general.import = ["~/.config/alacritty/nocturne.toml"]
+
+[colors.primary]
+background = "#2B303B"
+foreground = "#C8CFD8"
+
+[colors.cursor]
+text = "#2B303B"
+cursor = "#C8CFD8"
+
+[colors.selection]
+text = "#2B303B"
+background = "#9BB4C7"
+
+[colors.search.match]
+foreground = "#2B303B"
+background = "#A5B99C"
+
+[colors.hints.first]
+foreground = "#2B303B"
+background = "#CDBB93"
+
+[colors.hints.second]
+foreground = "#2B303B"
+background = "#9BB4C7"
+
+[colors.normal]
+black = "#353B47"
+red = "#B8838A"
+green = "#A5B99C"
+yellow = "#CDBB93"
+blue = "#829AB5"
+magenta = "#A693AE"
+cyan = "#8FAFA8"
+white = "#DCE1E8"
+
+[colors.bright]
+black = "#4D5665"
+red = "#C29A80"
+green = "#A5B99C"
+yellow = "#CDBB93"
+blue = "#9BB4C7"
+magenta = "#A693AE"
+cyan = "#8FAFA8"
+white = "#E6EAF0"

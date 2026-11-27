@@ -1,0 +1,19 @@
+{
+  "interval": 1.0,
+  "modules": [
+    "media",
+    "cpu",
+    "mem",
+    "temp",
+    "volume",
+    "net",
+    "clock"
+  ],
+  "weather": {
+    "enabled": false,
+    "latitude": null,
+    "longitude": null
+  },
+  "updates_interval": 1800,
+  "media_max_length": 32
+}

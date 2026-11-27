@@ -1,0 +1,80 @@
+# nocturne — instantWM rice
+# Install to ~/.config/instantwm/config.toml
+# Colors live in colors.toml (included below) so the palette is reusable.
+
+includes = [{ file = "colors.toml" }]
+
+# Muted nocturne palette base; colors.toml refines it.
+theme = "nord"
+
+status_command = "/bin/sleep infinity"
+
+# apply.sh replaces this with the nocturne status daemon path.
+exec_once = []
+
+# install.sh replaces @LAUNCHER_BIN@ with the installed launcher path.
+[[keybinds]]
+modifiers = ["Super"]
+key = "d"
+action = { spawn = ["@LAUNCHER_BIN@"] }
+
+[[rules]]
+title = "nocturne launcher"
+is_floating = "float_center"
+borderless = true
+
+[fonts]
+text_family = "Inter"
+text_size = 12.0
+icon_family = "Symbols Nerd Font"
+icon_size = 16.0
+
+[layout]
+inner_gap = 10
+outer_gap = 10
+smart_gaps = false
+maximized_gaps = true
+keyboard_resize_step = 0.05
+minimum_weight = 0.15
+pointer_edge_fraction = 0.34
+new_window_placement = "auto-resize"
+
+[window]
+border_width_px = 2
+snap_threshold = 32
+resize_hints = true
+decor_hints = true
+focus_follows_mouse = "normal"
+focus_follows_float_mouse = true
+raise_floating_on_click = false
+
+[focus]
+horizontal_edge = "overflow"
+vertical_edge = "wrap"
+
+[bar]
+show = true
+show_bottom = false
+tag_slots = 9
+height = 32
+startmenu_size = 30
+
+[systray]
+show = true
+pinning = 0
+spacing = 2
+menu_backend = "auto"
+
+[animations]
+enabled = true
+speed = 0.8
+
+[tags]
+count = 9
+names = []
+icons = []
+show_icons = false
+
+[cursor]
+theme = "Adwaita"
+size = 24
