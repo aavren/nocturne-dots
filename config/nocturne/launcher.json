@@ -2,6 +2,6 @@
   "icon_theme": "Adwaita",
   "max_results": 30,
   "terminal": "kitty",
-  "show_descriptions": false,
+  "show_descriptions": true,
   "theme": "matte"
 }
