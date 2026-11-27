@@ -1,6 +1,7 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 add_newline = false
+format = "$directory$character "
 
 [line_break]
 disabled = true
@@ -9,10 +10,6 @@ disabled = true
 success_symbol = "[](bold green)"
 error_symbol = "[](bold red)"
 vimcmd_symbol = "[](bold cyan)"
-
-[format]
-style = "bold"
-add_newline = false
 
 [aws]
 symbol = "  "
